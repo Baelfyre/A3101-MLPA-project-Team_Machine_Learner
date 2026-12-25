@@ -1,0 +1,10 @@
+# Candidate course toolkit; versions to be verified and pinned after setup.
+pandas
+numpy
+scikit-learn
+statsmodels
+scipy
+matplotlib
+seaborn
+plotly
+jupyter

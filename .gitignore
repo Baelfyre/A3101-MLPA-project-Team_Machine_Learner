@@ -1,0 +1,23 @@
+# Local environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+.env.*
+# Data and generated model artifacts are private by default
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+models/*
+!models/.gitkeep
+# Milestone data and model outputs
+Milestone_*/preprocessing/cleaned/*
+!Milestone_*/preprocessing/cleaned/.gitkeep
+Milestone_*/preprocessing/engineered/*
+!Milestone_*/preprocessing/engineered/.gitkeep
+Milestone_*/predictive_model/*.pkl
+Milestone_*/forecasting_model/*.pkl
