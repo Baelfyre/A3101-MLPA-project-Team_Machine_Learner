@@ -4,12 +4,24 @@ MO-IT134 | Mapúa Malayan Digital College
 
 ## Current task
 
-Prepare the FinMark data for Milestone 1, a model estimating purchase likelihood. The notebook loads the raw files, profiles issues and tests identifier recovery. Date cleaning, financial reconciliation and feature engineering remain in progress.
+Prepare the FinMark data for Milestone 1, a model estimating purchase likelihood. The notebook profiles the raw files, documents recovery rules and date assumptions, checks numerical estimates, and exports tables for exploratory data analysis (EDA). Predictive model development remains pending.
 
 ## Files
 
 - `preprocessing.ipynb` contains the Colab workflow.
 - `data/raw/` contains the original customer, product and transaction CSVs. Keep them unchanged.
+
+## Processed exports
+
+Running the notebook writes these files to `data/processed/`.
+
+- `customers_preprocessed.csv` and `products_preprocessed.csv` contain the prepared reference tables.
+- `transactions_preprocessed.csv` contains the prepared transactions. The `*_eda` columns include eligible PCA estimates, with a matching `*_eda_source` column identifying their origin. The main numeric columns retain observed and rule-recovered values.
+- `preprocessing_audit.csv` records the recovery methods and labeled estimates by source row position.
+
+The notebook includes a decision tree and explains each recovery method. Missing IDs, unsupported profits and ambiguous dates remain flagged. Currency is unspecified. PCA estimates are exploratory and may differ from the true values. Review date assumptions and estimate sources before using the exports. Fit any future modeling imputation on training data alone.
+
+For local execution, set `FINMARK_OUTPUT_DIR` to override the export directory. In Colab, download or copy the exports to persistent storage after running the notebook.
 
 Open the notebook in Google Colab from the repository. It reads the CSVs from `main`. For a local run, set `FINMARK_RAW_BASE` to the directory containing the CSVs. The notebook uses pandas, NumPy, Matplotlib and IPython.
 
