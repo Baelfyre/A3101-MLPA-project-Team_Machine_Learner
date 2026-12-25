@@ -18,6 +18,9 @@ Running the notebook writes these files to `data/processed/`.
 - `customers_preprocessed.csv` and `products_preprocessed.csv` contain the prepared reference tables.
 - `transactions_preprocessed.csv` contains the prepared transactions. The `*_eda` columns include eligible PCA estimates, with a matching `*_eda_source` column identifying their origin. The main numeric columns retain observed and rule-recovered values.
 - `preprocessing_audit.csv` records the recovery methods and labeled estimates by source row position.
+- `milestone1_purchase_features.csv` contains company snapshots, historical features and a provisional 30-day linked-purchase outcome. The notebook lists the candidate inputs and excluded metadata.
+
+Six-month and annual historical views support the future sales forecast. The 30-day Milestone 1 outcome is a separate exploratory proxy. Missing company links and unverified coverage prevent a zero from proving a non-purchase.
 
 The notebook includes a decision tree and explains each recovery method. Missing IDs, unsupported profits and ambiguous dates remain flagged. Currency is unspecified. PCA estimates are exploratory and may differ from the true values. Review date assumptions and estimate sources before using the exports. Fit any future modeling imputation on training data alone.
 
