@@ -8,7 +8,7 @@ MO-IT134 | Mapúa Malayan Digital College
 - Terminal assessment: Consolidate the project presentation and supporting outputs.
 
 ## Repository layout
-- `data/raw/` holds the original FinMark CSV files. Keep them unchanged and local.
+- `data/raw/` holds the original FinMark CSV files. Keep them unchanged.
 - `Milestone_1/preprocessing/` holds the Colab notebook and purpose-specific cleaned data, engineered features and audit outputs.
 - `Milestone_1/predictive_model/` holds the customer purchase model notebook.
 - `Milestone_2/preprocessing/` holds separate forecasting data preparation and audit outputs.
@@ -24,4 +24,4 @@ MO-IT134 | Mapúa Malayan Digital College
 5. Prepare and evaluate the sales forecast using chronological validation.
 
 ## Data handling
-Raw data, cleaned data and engineered data are ignored by Git by default. Review permissions and contents before sharing any outputs. Placeholder notebooks contain planning sections only and require implementation.
+The three authorized FinMark source CSVs are tracked in `data/raw/` for Colab access. The repository is public, so review permission before adding other data. Cleaned data, engineered data and model artifacts are ignored by Git by default. The Milestone 1 preprocessing notebook contains the initial inspection and ID recovery workflow. Other placeholder notebooks require implementation.

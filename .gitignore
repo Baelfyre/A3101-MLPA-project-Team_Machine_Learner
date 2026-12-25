@@ -7,9 +7,12 @@ __pycache__/
 .pytest_cache/
 .env
 .env.*
-# Data and generated model artifacts are private by default
+# Generated data and model artifacts are private by default
 data/raw/*
 !data/raw/.gitkeep
+!data/raw/customers_data.csv
+!data/raw/products_data.csv
+!data/raw/transactions_data.csv
 data/processed/*
 !data/processed/.gitkeep
 models/*

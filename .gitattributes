@@ -1,0 +1,2 @@
+# Preserve the retrieved UTF-8 CSV bytes across platforms.
+data/raw/*.csv -text
