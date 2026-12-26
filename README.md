@@ -4,7 +4,7 @@ MO-IT134 | Mapúa Malayan Digital College
 
 ## Current task
 
-Prepare the FinMark data for Milestone 1, a model estimating purchase likelihood. The notebook profiles the raw files, documents recovery rules and date assumptions, checks numerical estimates, and exports tables for exploratory data analysis (EDA). Predictive model development remains pending.
+Work through FinMark data preprocessing, candidate feature engineering and exploratory data analysis (EDA) in sequence. The notebook profiles the raw files, documents recovery rules and date assumptions, checks numerical estimates, and exports candidate tables for EDA. The complete Milestone 1 guidelines are pending. Target selection and model development remain open.
 
 ## Files
 
@@ -13,15 +13,23 @@ Prepare the FinMark data for Milestone 1, a model estimating purchase likelihood
 
 ## Processed exports
 
-Running the notebook writes these files to `data/processed/`.
+Running the notebook writes the following cleaned tables and audit to `data/processed/`.
 
 - `customers_preprocessed.csv` and `products_preprocessed.csv` contain the prepared reference tables.
 - `transactions_preprocessed.csv` contains the prepared transactions. The `*_eda` columns include eligible PCA estimates, with a matching `*_eda_source` column identifying their origin. The main numeric columns retain observed and rule-recovered values.
 - `preprocessing_audit.csv` records the recovery methods and labeled estimates by source row position.
 
+## Feature exports
+
+The notebook writes `data/features/milestone1_purchase_features.csv` separately. It contains candidate company snapshots and historical features for EDA, with no finalized purchase target. The notebook lists candidate inputs and review fields.
+
+Section 20 contains the Milestone 1 EDA guide questions and suggested evidence. The questions are planning aids. EDA findings and model decisions remain open.
+
+Historical windows and snapshot dates are exploratory choices. Missing company links and unverified coverage prevent a zero count from proving a non-purchase. No outcome window has been selected.
+
 The notebook includes a decision tree and explains each recovery method. Missing IDs, unsupported profits and ambiguous dates remain flagged. Currency is unspecified. PCA estimates are exploratory and may differ from the true values. Review date assumptions and estimate sources before using the exports. Fit any future modeling imputation on training data alone.
 
-For local execution, set `FINMARK_OUTPUT_DIR` to override the export directory. In Colab, download or copy the exports to persistent storage after running the notebook.
+For local execution, set `FINMARK_OUTPUT_DIR` to override the cleaned-data directory. Feature exports default to its sibling `features/` directory. Set `FINMARK_FEATURE_DIR` to override that location. In Colab, download or copy the exports to persistent storage after running the notebook.
 
 Open the notebook in Google Colab from the repository. It reads the CSVs from `main`. For a local run, set `FINMARK_RAW_BASE` to the directory containing the CSVs. The notebook uses pandas, NumPy, Matplotlib and IPython.
 
@@ -37,6 +45,6 @@ The files were retrieved as UTF-8 text from the FinMark course dataset folder in
 
 ## Later work
 
-After preprocessing, develop and evaluate the Milestone 1 purchase model. Milestone 2 will forecast six months of sales using historical data. The final presentation will explain the methods, findings and limitations. Add files for these stages when work begins.
+Next, examine candidate features through EDA and review the data limitations. Obtain the complete Milestone 1 guidelines before confirming the target, eligible records, model and evaluation approach. Milestone 2 forecasting and the final presentation are outside the current scope.
 
 This repository is public. Review permission before publishing additional data.
